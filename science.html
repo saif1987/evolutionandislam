@@ -1,0 +1,63 @@
+<div class="max-w-6xl mx-auto">
+    <div class="text-center mb-12">
+        <span class="bg-cyan-100 text-cyan-800 px-4 py-1 rounded-full text-sm font-bold tracking-wide">থিওরি অফ ইভোলিউশন</span>
+        <h2 class="text-4xl font-bold text-[#0f766e] mt-4 mb-4">বিবর্তনের সহজ বৈজ্ঞানিক ব্যাখ্যা</h2>
+        <p class="text-lg text-slate-600">বিবর্তন কেবল একটি ধারণা নয়, এটি জীবাশ্ম, এনাটমি এবং জেনেটিক্স দ্বারা প্রমাণিত একটি চলমান প্রক্রিয়া।</p>
+        <button onclick="scrollToTop()" class="mt-4 text-sm text-slate-500 hover:text-slate-800 underline">← মূল মেনুতে ফিরে যান</button>
+    </div>
+
+    <!-- Scientific Pillars Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+        <!-- Card 1: Fossil Record -->
+        <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
+            <h3 class="text-xl font-bold text-[#0f766e] mb-3">১. জীবাশ্মের প্রমাণ (Fossils)</h3>
+            <p class="text-slate-600 text-sm mb-4">সময়ের সাথে প্রাণীর দৈহিক পরিবর্তনের ছাপ পাথরে খোদাই করা আছে। তিমি মাছের বিবর্তন এর উজ্জ্বল দৃষ্টান্ত।</p>
+            <div class="bg-slate-100 p-3 rounded text-xs space-y-2">
+                <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>প্যাকিসেটাস (স্থলচর, নেকড়ে আকৃতি)</div>
+                <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>অ্যাম্বুলোসেটাস (হাঁটা তিমি)</div>
+                <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>আধুনিক তিমি (জলজ)</div>
+            </div>
+        </div>
+
+        <!-- Card 2: Anatomy -->
+        <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
+            <h3 class="text-xl font-bold text-[#0f766e] mb-3">২. এনাটমি বা গঠনতত্ত্ব</h3>
+            <p class="text-slate-600 text-sm mb-4">বিভিন্ন প্রাণীর অঙ্গের হাড়ের গঠনে আশ্চর্যজনক মিল পাওয়া যায়, যা 'হোমোলগাস' (Homologous) অঙ্গ নামে পরিচিত।</p>
+            <div class="mt-4 flex justify-center space-x-4 text-center text-xs text-slate-500">
+                <div class="bg-cyan-50 p-2 rounded">মানুষের হাত</div>
+                <div class="bg-cyan-50 p-2 rounded">পাখির ডানা</div>
+                <div class="bg-cyan-50 p-2 rounded">তিমির ফ্লিপার</div>
+            </div>
+            <p class="text-xs text-center mt-2 text-cyan-700 font-semibold">ভিন্ন কাজ, কিন্তু হাড়ের গঠন এক = সাধারণ পূর্বপুরুষ</p>
+        </div>
+
+        <!-- Card 3: DNA -->
+        <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
+            <h3 class="text-xl font-bold text-[#0f766e] mb-3">৩. ডিএনএ (DNA) প্রমাণ</h3>
+            <p class="text-slate-600 text-sm mb-4">জেনেটিক কোড বিবর্তনের সবচেয়ে শক্তিশালী প্রমাণ।</p>
+            <div class="chart-container h-32 w-full flex justify-center items-center">
+                <canvas id="dnaChart"></canvas>
+            </div>
+            <p class="text-center text-xs text-slate-500 mt-2">মানুষ ও শিম্পাঞ্জির ডিএনএ মিল প্রায় ৯৯%</p>
+        </div>
+    </div>
+
+    <!-- Misconceptions -->
+    <div class="bg-[#115e59] text-white rounded-2xl p-8 shadow-xl">
+        <h3 class="text-2xl font-bold mb-6 text-center text-cyan-300">বিবর্তন নিয়ে প্রচলিত ভুল ধারণা</h3>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-[#134e4a] p-4 rounded-lg">
+                <h4 class="font-bold text-red-300 mb-2">ভুল: "বিবর্তন শুধুই একটি থিওরি"</h4>
+                <p class="text-sm text-slate-200">সঠিক: বিজ্ঞানে 'থিওরি' মানে প্রমাণিত ব্যাখ্যা (যেমন: মধ্যাকর্ষণ থিওরি)। এটি নিছক অনুমান নয়।</p>
+            </div>
+            <div class="bg-[#134e4a] p-4 rounded-lg">
+                <h4 class="font-bold text-red-300 mb-2">ভুল: "মানুষ বানর থেকে এসেছে"</h4>
+                <p class="text-sm text-slate-200">সঠিক: মানুষ বানর থেকে আসেনি; বরং মানুষ এবং বানর উভয়েই লক্ষ বছর আগে একটি 'কমন অ্যানসেস্টর' বা সাধারণ পূর্বপুরুষ থেকে আলাদা হয়েছে।</p>
+            </div>
+            <div class="bg-[#134e4a] p-4 rounded-lg">
+                <h4 class="font-bold text-red-300 mb-2">ভুল: "বিবর্তন এখন আর হয় না"</h4>
+                <p class="text-sm text-slate-200">সঠিক: বিবর্তন একটি অতি ধীর প্রক্রিয়া, যা আজও চলমান (যেমন: ব্যাকটেরিয়ার অ্যান্টিবায়োটিক রেজিস্ট্যান্স)।</p>
+            </div>
+        </div>
+    </div>
+</div>

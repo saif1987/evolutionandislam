@@ -82,214 +82,13 @@
     </header>
 
     <!-- SECTION 1: HISTORY (ঐতিহাসিক প্রেক্ষাপট) -->
-    <section id="history" class="section-hidden min-h-screen py-16 px-4 bg-[#fffcf5]">
-        <div class="max-w-5xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-[#78350f] mb-4">বিবর্তন চিন্তার ঐতিহাসিক যাত্রা</h2>
-                <p class="text-lg text-[#92400e]">ডারউইনের অনেক আগে থেকেই মুসলিম ও গ্রিক মনীষীরা পরিবর্তনের ইঙ্গিত দিয়েছিলেন।</p>
-                <button onclick="scrollToTop()" class="mt-4 text-sm text-slate-500 hover:text-slate-800 underline">← মূল মেনুতে ফিরে যান</button>
-            </div>
-
-            <div class="relative">
-                <div class="timeline-line md:block hidden"></div>
-                
-                <!-- Timeline Items -->
-                <div class="space-y-12">
-                    <!-- Item 1: Greek -->
-                    <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
-                        <div class="md:w-5/12 text-right pr-8 order-2 md:order-1">
-                            <h3 class="text-2xl font-bold text-[#78350f]">প্রাচীন যুগ: অ্যারিস্টটল</h3>
-                            <p class="text-sm text-[#b45309] mb-2">(৩৮৪-৩২২ খ্রিস্টপূর্বাব্দ)</p>
-                            <p class="text-slate-700">তিনি 'Scala Naturae' বা 'Great Chain of Beings'-এর ধারণা দেন। যদিও তিনি প্রজাতিকে অপরিবর্তনীয় মনে করতেন, তবুও জীববৈচিত্র্যের একটি সিঁড়ি কল্পনা করেছিলেন।</p>
-                        </div>
-                        <div class="w-12 h-12 bg-[#78350f] rounded-full flex items-center justify-center text-white font-bold order-1 md:order-2 border-4 border-white shadow">১</div>
-                        <div class="md:w-5/12 pl-8 order-3 md:order-3"></div>
-                    </div>
-
-                    <!-- Item 2: Muslim Golden Age -->
-                    <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
-                        <div class="md:w-5/12 text-right pr-8 order-2 md:order-1"></div>
-                        <div class="w-12 h-12 bg-[#b45309] rounded-full flex items-center justify-center text-white font-bold order-1 md:order-2 border-4 border-white shadow">২</div>
-                        <div class="md:w-5/12 pl-8 order-3 md:order-2">
-                            <h3 class="text-2xl font-bold text-[#78350f]">মধ্যযুগ: মুসলিম মনীষীগণ</h3>
-                            <p class="text-sm text-[#b45309] mb-2">আল-জাহিজ ও ইবনে খালদুন</p>
-                            <p class="text-slate-700">
-                                <strong>আল-জাহিজ (৭৭৬-৮৬৮):</strong> তাঁর 'কিতাব আল-হায়াওয়ান'-এ পরিবেশের প্রভাবে প্রাণীদের অভিযোজন ও টিকে থাকার সংগ্রামের কথা উল্লেখ করেন।<br>
-                                <strong>ইবনে খালদুন (১৩৩২-১৪০৬):</strong> তিনি 'মুকাদ্দিমা' গ্রন্থে জীবের ক্রমবিকাশ ও পরিবর্তনের (Transmutation) ধারণা দেন।
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Item 3: Pre-Darwin Europe -->
-                    <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
-                        <div class="md:w-5/12 text-right pr-8 order-2 md:order-1">
-                            <h3 class="text-2xl font-bold text-[#78350f]">আধুনিক যুগের সূচনা</h3>
-                            <p class="text-sm text-[#b45309] mb-2">ল্যামার্ক ও মালথুস</p>
-                            <p class="text-slate-700">
-                                <strong>ল্যামার্ক:</strong> অর্জিত বৈশিষ্ট্যের বংশানুক্রমিক সঞ্চলন (ব্যবহার ও অব্যবহারের সূত্র)।<br>
-                                <strong>মালথুস:</strong> জনসংখ্যা তত্ত্ব ও অস্তিত্বের জন্য সংগ্রাম।
-                            </p>
-                        </div>
-                        <div class="w-12 h-12 bg-[#d97706] rounded-full flex items-center justify-center text-white font-bold order-1 md:order-2 border-4 border-white shadow">৩</div>
-                        <div class="md:w-5/12 pl-8 order-3 md:order-3"></div>
-                    </div>
-
-                    <!-- Item 4: Darwin -->
-                    <div class="flex flex-col md:flex-row items-center justify-between relative z-10">
-                        <div class="md:w-5/12 text-right pr-8 order-2 md:order-1"></div>
-                        <div class="w-16 h-16 bg-[#78350f] rounded-full flex items-center justify-center text-white text-2xl font-bold order-1 md:order-2 border-4 border-white shadow-xl">৪</div>
-                        <div class="md:w-5/12 pl-8 order-3 md:order-2">
-                            <h3 class="text-2xl font-bold text-[#78350f]">চার্লস ডারউইন (১৮৫৯)</h3>
-                            <p class="text-sm text-[#b45309] mb-2">'On the Origin of Species'</p>
-                            <div class="bg-amber-100 p-4 rounded-lg border-l-4 border-[#78350f]">
-                                <ul class="list-disc list-inside text-sm font-semibold text-[#78350f]">
-                                    <li>ন্যাচারাল সিলেকশন (প্রাকৃতিক নির্বাচন)</li>
-                                    <li>ভেরিয়েশন (বৈচিত্র্য)</li>
-                                    <li>সারভাইভাল অফ দি ফিটেস্ট</li>
-                                    <li>কমন ডিসেন্ট (অভিন্ন পূর্বপুরুষ)</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section id="history" class="section-hidden min-h-screen py-16 px-4 bg-[#fffcf5]"></section>
 
     <!-- SECTION 2: SCIENCE (বৈজ্ঞানিক ব্যাখ্যা) -->
-    <section id="science" class="section-hidden min-h-screen py-16 px-4 bg-[#f0fdfa]">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-12">
-                <span class="bg-cyan-100 text-cyan-800 px-4 py-1 rounded-full text-sm font-bold tracking-wide">থিওরি অফ ইভোলিউশন</span>
-                <h2 class="text-4xl font-bold text-[#0f766e] mt-4 mb-4">বিবর্তনের সহজ বৈজ্ঞানিক ব্যাখ্যা</h2>
-                <p class="text-lg text-slate-600">বিবর্তন কেবল একটি ধারণা নয়, এটি জীবাশ্ম, এনাটমি এবং জেনেটিক্স দ্বারা প্রমাণিত একটি চলমান প্রক্রিয়া।</p>
-                <button onclick="scrollToTop()" class="mt-4 text-sm text-slate-500 hover:text-slate-800 underline">← মূল মেনুতে ফিরে যান</button>
-            </div>
-
-            <!-- Scientific Pillars Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-                <!-- Card 1: Fossil Record -->
-                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
-                    <h3 class="text-xl font-bold text-[#0f766e] mb-3">১. জীবাশ্মের প্রমাণ (Fossils)</h3>
-                    <p class="text-slate-600 text-sm mb-4">সময়ের সাথে প্রাণীর দৈহিক পরিবর্তনের ছাপ পাথরে খোদাই করা আছে। তিমি মাছের বিবর্তন এর উজ্জ্বল দৃষ্টান্ত।</p>
-                    <div class="bg-slate-100 p-3 rounded text-xs space-y-2">
-                        <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>প্যাকিসেটাস (স্থলচর, নেকড়ে আকৃতি)</div>
-                        <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>অ্যাম্বুলোসেটাস (হাঁটা তিমি)</div>
-                        <div class="flex items-center"><span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>আধুনিক তিমি (জলজ)</div>
-                    </div>
-                </div>
-
-                <!-- Card 2: Anatomy -->
-                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
-                    <h3 class="text-xl font-bold text-[#0f766e] mb-3">২. এনাটমি বা গঠনতত্ত্ব</h3>
-                    <p class="text-slate-600 text-sm mb-4">বিভিন্ন প্রাণীর অঙ্গের হাড়ের গঠনে আশ্চর্যজনক মিল পাওয়া যায়, যা 'হোমোলগাস' (Homologous) অঙ্গ নামে পরিচিত।</p>
-                    <div class="mt-4 flex justify-center space-x-4 text-center text-xs text-slate-500">
-                        <div class="bg-cyan-50 p-2 rounded">মানুষের হাত</div>
-                        <div class="bg-cyan-50 p-2 rounded">পাখির ডানা</div>
-                        <div class="bg-cyan-50 p-2 rounded">তিমির ফ্লিপার</div>
-                    </div>
-                    <p class="text-xs text-center mt-2 text-cyan-700 font-semibold">ভিন্ন কাজ, কিন্তু হাড়ের গঠন এক = সাধারণ পূর্বপুরুষ</p>
-                </div>
-
-                <!-- Card 3: DNA -->
-                <div class="bg-white p-6 rounded-xl shadow-md card-hover border-t-4 border-[#0d9488]">
-                    <h3 class="text-xl font-bold text-[#0f766e] mb-3">৩. ডিএনএ (DNA) প্রমাণ</h3>
-                    <p class="text-slate-600 text-sm mb-4">জেনেটিক কোড বিবর্তনের সবচেয়ে শক্তিশালী প্রমাণ।</p>
-                    <div class="chart-container h-32 w-full flex justify-center items-center">
-                        <canvas id="dnaChart"></canvas>
-                    </div>
-                    <p class="text-center text-xs text-slate-500 mt-2">মানুষ ও শিম্পাঞ্জির ডিএনএ মিল প্রায় ৯৯%</p>
-                </div>
-            </div>
-
-            <!-- Misconceptions -->
-            <div class="bg-[#115e59] text-white rounded-2xl p-8 shadow-xl">
-                <h3 class="text-2xl font-bold mb-6 text-center text-cyan-300">বিবর্তন নিয়ে প্রচলিত ভুল ধারণা</h3>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <div class="bg-[#134e4a] p-4 rounded-lg">
-                        <h4 class="font-bold text-red-300 mb-2">ভুল: "বিবর্তন শুধুই একটি থিওরি"</h4>
-                        <p class="text-sm text-slate-200">সঠিক: বিজ্ঞানে 'থিওরি' মানে প্রমাণিত ব্যাখ্যা (যেমন: মধ্যাকর্ষণ থিওরি)। এটি নিছক অনুমান নয়।</p>
-                    </div>
-                    <div class="bg-[#134e4a] p-4 rounded-lg">
-                        <h4 class="font-bold text-red-300 mb-2">ভুল: "মানুষ বানর থেকে এসেছে"</h4>
-                        <p class="text-sm text-slate-200">সঠিক: মানুষ বানর থেকে আসেনি; বরং মানুষ এবং বানর উভয়েই লক্ষ বছর আগে একটি 'কমন অ্যানসেস্টর' বা সাধারণ পূর্বপুরুষ থেকে আলাদা হয়েছে।</p>
-                    </div>
-                    <div class="bg-[#134e4a] p-4 rounded-lg">
-                        <h4 class="font-bold text-red-300 mb-2">ভুল: "বিবর্তন এখন আর হয় না"</h4>
-                        <p class="text-sm text-slate-200">সঠিক: বিবর্তন একটি অতি ধীর প্রক্রিয়া, যা আজও চলমান (যেমন: ব্যাকটেরিয়ার অ্যান্টিবায়োটিক রেজিস্ট্যান্স)।</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section id="science" class="section-hidden min-h-screen py-16 px-4 bg-[#f0fdfa]"></section>
 
     <!-- SECTION 3: ISLAM (ইসলাম ও বিবর্তন) -->
-    <section id="islam" class="section-hidden min-h-screen py-16 px-4 bg-[#f0fdf4]">
-        <div class="max-w-6xl mx-auto">
-            <div class="text-center mb-12">
-                <h2 class="text-4xl font-bold text-[#065f46] mb-4">ইসলাম ও বিবর্তন তত্ত্ব</h2>
-                <p class="text-lg text-slate-700">কুরআন কোনো বিজ্ঞান গ্রন্থ নয়, এটি 'হেদায়েত' বা পথপ্রদর্শনকারী গ্রন্থ। বিজ্ঞানের সাথে এর বিরোধ কি আবশ্যিক?</p>
-                <button onclick="scrollToTop()" class="mt-4 text-sm text-slate-500 hover:text-slate-800 underline">← মূল মেনুতে ফিরে যান</button>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
-                
-                <!-- Left Column: Quranic Perspective -->
-                <div class="space-y-6">
-                    <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-emerald-600">
-                        <h3 class="text-xl font-bold text-[#065f46] mb-2 serif">সৃষ্টির পর্যায়ক্রম (Stages of Creation)</h3>
-                        <p class="text-slate-600 text-sm mb-4">কুরআনে মানব সৃষ্টির বিভিন্ন পর্যায়ের ইঙ্গিত দেওয়া হয়েছে যা দীর্ঘ সময়ের ব্যবধান বোঝায়।</p>
-                        <div class="bg-emerald-50 p-4 rounded-lg">
-                            <p class="serif text-lg text-emerald-900 leading-loose text-right">
-                                ...وَبَدَأَ خَلْقَ الْإِنْسَانِ مِنْ طِينٍ (7) ثُمَّ جَعَلَ نَسْلَهُ مِنْ سُلَالَةٍ مِنْ مَاءٍ مَهِينٍ (8) ثُمَّ سَوَّاهُ وَنَفَخَ فِيهِ مِنْ رُوحِهِ...
-                            </p>
-                            <p class="text-sm text-emerald-800 mt-2">
-                                "তিনি মানব সৃষ্টির <strong>সূচনা</strong> করেছেন মাটি থেকে। এরপর তিনি তার বংশধারা চালু রেখেছেন তুচ্ছ পানির নির্যাস থেকে। তারপর তিনি তাকে সুবিন্যস্ত করেছেন এবং তাতে তাঁর <strong>রূহ</strong> ফুঁকে দিয়েছেন..." <br>
-                                <span class="font-bold text-xs">(সূরা আস-সাজদাহ: ৭-৯)</span>
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-emerald-600">
-                        <h3 class="text-xl font-bold text-[#065f46] mb-2 serif">আদম (আ.) এর সৃষ্টি</h3>
-                        <p class="text-slate-600 text-sm">
-                            কুরআনে আদম (আ.) এবং ঈসা (আ.)-এর তুলনা করা হয়েছে। উভয়েই আল্লাহর হুকুমে ('কুন ফায়াকুন') সৃষ্টি, কিন্তু এর মাঝে জাগতিক প্রক্রিয়ার উপস্থিতি থাকতে পারে। সূরা আল-ইমরান (৩:৫৯) অনুযায়ী তাদের সৃষ্টির উপমা একই।
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Right Column: Scientific & Scholarly Reconciliation -->
-                <div class="space-y-6">
-                    <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-amber-500">
-                        <h3 class="text-xl font-bold text-[#854d0e] mb-2">তাত্ত্বিক অবস্থান: "এটি সাংঘর্ষিক নয়"</h3>
-                        <p class="text-slate-700 leading-relaxed text-sm">
-                            অনেকের মতে, বিবর্তনবাদ ও ইসলাম পরস্পরবিরোধী নয়। কারণ:
-                        </p>
-                        <ul class="list-disc list-inside mt-4 space-y-2 text-slate-700 text-sm">
-                            <li><strong>কাজের ক্ষেত্র ভিন্ন:</strong> বিজ্ঞান বর্ণনা করে "কিভাবে" (How) সৃষ্টি হয়েছে, আর ধর্ম বর্ণনা করে "কেন" (Why) এবং "কার দ্বারা" (Who) সৃষ্টি হয়েছে।</li>
-                            <li><strong>ম্যাক্রো ও মাইক্রো বিবর্তন:</strong> অনেক ইসলামি স্কলার (যেমন জাভেদ আহমেদ গামিদী) মাইক্রো বিবর্তন বা প্রজাতির ভেতরের পরিবর্তন মেনে নেন, কিন্তু 'কমন অ্যানসেস্টর' ধারণা নিয়ে দ্বিমত পোষণ করেন।</li>
-                            <li><strong>রূহ ও দেহ:</strong> দেহ বা শরীর বিবর্তনের প্রক্রিয়ায় গঠিত হতে পারে (মাটি -> কাদা -> প্রাণীরূপ), কিন্তু 'রূহ' বা আত্মা আল্লাহ সরাসরি ফুঁকে দিয়েছেন, যা মানুষকে অন্যান্য প্রাণী থেকে আলাদা করেছে (Human Consciousness)।</li>
-                        </ul>
-                    </div>
-
-                    <div class="bg-[#fffbeb] p-6 rounded-xl shadow-sm">
-                        <h3 class="text-lg font-bold text-[#854d0e] mb-2">জেনেটিক্স ও আদম (Mitochondrial Eve & Y-Adam)</h3>
-                        <p class="text-xs text-slate-600 mb-2">
-                            বিজ্ঞানী ড. রানা দাজানি এবং অন্যান্যদের মতে, বিজ্ঞানে প্রমাণিত 'মাইটোকন্ড্রিয়াল ইভ' এবং 'ওয়াই-ক্রোমোজোমাল অ্যাডাম' সকল জীবিত মানুষের সাধারণ পূর্বপুরুষ। এটি সকল মানুষের "একক সত্তা" (নফস ওয়াহিদা - সূরা নিসা ৪:১) থেকে আসার ধারণার সাথে সামঞ্জস্যপূর্ণ হতে পারে।
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Conclusion Box -->
-            <div class="mt-16 bg-gradient-to-r from-emerald-800 to-teal-900 text-white p-8 rounded-2xl text-center shadow-2xl">
-                <h3 class="text-2xl font-bold mb-4">উপসংহার: বিশ্বাস ও যুক্তির সহাবস্থান</h3>
-                <p class="max-w-3xl mx-auto text-emerald-100 leading-relaxed">
-                    বিবর্তন তত্ত্ব এবং ইসলামি বিশ্বাসের সম্পর্ককে সরলরৈখিকভাবে "সত্য" বা "মিথ্যা" দিয়ে বিচার করা কঠিন। বিবর্তন যদি সৃষ্টির একটি <strong>প্রক্রিয়া</strong> হয়, তবে ইসলাম সেই প্রক্রিয়ার পেছনের <strong>স্রষ্টা বা কারিগর</strong>-এর পরিচয় দেয়। দেহ গঠনের জৈবিক প্রক্রিয়া এবং রুহ জগত থেকে আসা চেতনার সংমিশ্রণই হলো মানুষ। তাই চূড়ান্ত বিচারে, এটি সরাসরি সাংঘর্ষিক নয়, বরং ব্যাখ্যার ভিন্নতা।
-                </p>
-            </div>
-        </div>
-    </section>
+    <section id="islam" class="section-hidden min-h-screen py-16 px-4 bg-[#f0fdf4]"></section>
 
     <!-- Footer -->
     <footer class="bg-[#0f172a] text-slate-400 py-8 text-center text-sm">
@@ -298,20 +97,40 @@
 
     <script>
         // Tab Navigation Logic
-        function showSection(sectionId) {
+        async function showSection(sectionId) {
             // Hide all sections
             document.getElementById('history').classList.remove('section-active');
             document.getElementById('science').classList.remove('section-active');
             document.getElementById('islam').classList.remove('section-active');
             
             // Wait a tiny bit for transition effect then hide display
-            setTimeout(() => {
+            setTimeout(async () => {
                 document.getElementById('history').style.display = 'none';
                 document.getElementById('science').style.display = 'none';
                 document.getElementById('islam').style.display = 'none';
 
                 // Show selected section
                 const selected = document.getElementById(sectionId);
+
+                // Load content if it's not already loaded
+                if (selected.innerHTML.trim() === '') {
+                    try {
+                        const response = await fetch(`${sectionId}.html`);
+                        if (!response.ok) {
+                            throw new Error(`Failed to load ${sectionId}.html`);
+                        }
+                        selected.innerHTML = await response.text();
+                        
+                        // If science section, initialize its chart
+                        if (sectionId === 'science') {
+                            initializeChart();
+                        }
+                    } catch (error) {
+                        console.error("Error loading section:", error);
+                        selected.innerHTML = `<div class="text-center text-red-500">দুঃখিত, এই মুহূর্তে কন্টেন্ট লোড করা যাচ্ছে না।</div>`;
+                    }
+                }
+                
                 selected.style.display = 'block';
                 // Trigger reflow
                 void selected.offsetWidth;
@@ -326,29 +145,32 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // Initialize Chart.js for DNA
-        const ctx = document.getElementById('dnaChart').getContext('2d');
-        new Chart(ctx, {
-            type: 'doughnut',
-            data: {
-                labels: ['মিল (Shared DNA)', 'পার্থক্য (Difference)'],
-                datasets: [{
-                    data: [99, 1],
-                    backgroundColor: ['#0d9488', '#cbd5e1'],
-                    borderWidth: 0
-                }]
-            },
-            options: {
-                responsive: true,
-                maintainAspectRatio: false,
-                plugins: {
-                    legend: {
-                        display: false
-                    }
+        // Initialize Chart.js for DNA, only when needed
+        function initializeChart() {
+            const ctx = document.getElementById('dnaChart')?.getContext('2d');
+            if (!ctx) return; // Exit if canvas not found
+            new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['মিল (Shared DNA)', 'পার্থক্য (Difference)'],
+                    datasets: [{
+                        data: [99, 1],
+                        backgroundColor: ['#0d9488', '#cbd5e1'],
+                        borderWidth: 0
+                    }]
                 },
-                cutout: '70%'
-            }
-        });
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: false
+                        }
+                    },
+                    cutout: '70%'
+                }
+            });
+        }
     </script>
 </body>
 </html>
